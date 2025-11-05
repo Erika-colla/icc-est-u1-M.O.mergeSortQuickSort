@@ -1,18 +1,15 @@
-## Getting Started
+# Estructura de Datos
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+**Estudiante:** Erika Collaguazo
 
-## Folder Structure
+**Carrera:** Computacion
 
-The workspace contains two folders by default, where:
+**Correo Estudiantil:** ecollaguazom@est.ups.edu.ec
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Metodos de ordenamiento *Mergue sort* y *Quick sort*.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+### Salidas esperadas 
+- Mergue sort con pasos
+![alt text](MergeSalida.png)
+- Quick Sort con pasos
+![alt text](QuickSalida.png)
